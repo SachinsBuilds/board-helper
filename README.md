@@ -66,7 +66,7 @@ Revise its formulas/concepts first, then do 5 timed questions.
 
 - Very short times (1 sec, 2 sec, 3 sec, 4 sec) look like timer misreads for fast questions. I kept them as recorded instead of guessing.
 
-- This data is only one Science sittinface Areas and Volumeg of 20 questions. Maths Surs is not in this data, so tool cannot say anything about Maths.
+- This data is only one Science sitting of 20 questions. Maths Surface Areas and Volumes is not in this data, so tool cannot say anything about Maths.
 
 - formula_stuck under 60 sec is not counted in formula column. For example Q34 Electricity Wrong in 4 sec is counted as Wrong, but not as long formula_stuck.
 
