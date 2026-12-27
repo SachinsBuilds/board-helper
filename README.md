@@ -84,3 +84,18 @@ Revise its formulas/concepts first, then do 5 timed questions.
 
 - photos/ - 2 timestamped photos from sitting
 
+- reflection.md - Step 4 reflection written by me in my own words
+
+- ai-chats/ - AI chats I used for research, data, code and reflection review
+
+## 3-Minute Screen Recording
+
+Watch my tool running here (3 Min Tool Demo): https://youtu.be/wBvGDmtS3WU
+
+In the video I show:
+
+1. Running `python3 main.py` - Electricity rank 1 on my 27 Dec data
+
+1. Changing FORMULA_MIN_SEC from 60 to 30 live - formula_stuck changes but rank stays Electricity
+
+1. Adding a bad row with time `abc` - tool does not crash, it skips the row
