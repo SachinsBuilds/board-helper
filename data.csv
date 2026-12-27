@@ -1,0 +1,21 @@
+﻿Date,Subject,Chapter,Q.no,Marks,time_taken_sec,R/W,Mistake
+2026-12-27,Biology,Our Environment,1,1,16,Correct,none
+2026-12-27,Chemistry,Acid and Base,20,1,10,Correct,none
+2026-12-27,Chemistry,Acid and Base,21,1,42,Correct,formula_stuck
+2026-12-27,Physics,Electricity,30,1,50,Wrong,formula_stuck
+2026-12-27,Physics,Magnetic Field,32,1,1,Correct,concept_not_clear
+2026-12-27,Physics,Electricity,31,1,30,Correct,none
+2026-12-27,Physics,Electricity,34,2,4,Wrong,formula_stuck
+2026-12-27,Physics,Light,39(a),5,146,Correct,calculation_error
+2026-12-27,Physics,Electricity,37(c),3,121,Wrong,formula_stuck
+2026-12-27,Biology,Control and Coordination,5,1,6,Correct,none
+2026-12-27,Physics,Human Eye,16,2,25,Correct,none
+2026-12-27,Physics,Magnetic Field,23,5,232,Wrong,concept_not_clear
+2026-12-27,Biology,Life Process,7,5,240,Partial,diagram_error
+2026-12-27,Biology,How do Organism Produce,9,2,103,Correct,none
+2026-12-27,Physics,Human Eye,27,5,245,Wrong,concept_not_clear
+2026-12-27,Chemistry,Metal and Not Metals,16,2,3,Correct,formula_stuck
+2026-12-27,Chemistry,Chemical reactions and Equations,17,2,2,Wrong,concept_not_clear
+2026-12-27,Biology,Our Environment,15,1,52,Correct,none
+2026-12-27,Physics,Electricity,9,1,117,Correct,none
+2026-12-27,Physics,Electricity,36,5,269,Wrong,formula_stuck
